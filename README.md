@@ -15,7 +15,7 @@ Dans cette formation vous apprendrez à faire des tests unitaires et des mocks a
 
 L'ensemble des concepts pour le langage Java sont présent à [la FAQ tests](https://java.developpez.com/faq/tests/) sur developpez.com.
 
-Vous avez également les slides de la formation [ici](./slides_formation.pdf).
+Vous avez également les slides de la formation [ici](./slides.pdf).
 
 Vous avez aussi les vidéos de la formation disponibles sur youtube:
 * [Partie 1](https://youtu.be/riikMWhuJGg)
