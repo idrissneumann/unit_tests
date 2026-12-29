@@ -19,7 +19,7 @@ unittest:
     refs:
       - /^(main.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - ci/tests.sh
       - todoapi/*
       - todoapi/tests/*
