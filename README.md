@@ -26,7 +26,6 @@ Vous avez aussi les vidéos de la formation disponibles sur youtube:
 * Repo principal : https://gitlab.comwork.io/comwork_training/unit_tests
 * Miroir github : https://github.com/idrissneumann/unit_tests.git
 * Miroir gitlab : https://gitlab.com/ineumann/unit_tests.git
-* Miroir bitbucket : https://bitbucket.org/idrissneumann/unit_tests.git
 
 ## Pré-requis
 
